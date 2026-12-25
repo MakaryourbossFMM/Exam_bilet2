@@ -1,5 +1,6 @@
-def peet(name):
+def geet(name):
     """
+    авуауауауацауауца
     qwewqweqwezxczxc.
     Если имя пустое или None — приветствует гостя.
     """
